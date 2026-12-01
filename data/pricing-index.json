@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-11-24",
+  "updated_at": "2026-12-01",
   "source": "https://ai-webcatalog.space/ru/pricing-index",
   "methodology_url": "https://ai-webcatalog.space/ru/methodology/pricing",
-  "tools_clean_total": 411,
-  "with_free_tier": 232,
-  "with_trial": 114,
+  "tools_clean_total": 412,
+  "with_free_tier": 231,
+  "with_trial": 117,
   "no_vpn_total": 166,
   "sbp_total": 120,
-  "mir_total": 83,
+  "mir_total": 84,
   "medians": {
     "EUR": {
-      "median": 12.0,
+      "median": 10.0,
       "p25": 8.0,
-      "p75": 18.0,
-      "tools": 25
+      "p75": 17.0,
+      "tools": 27
     },
     "RUB": {
       "median": 890.0,
@@ -25,7 +25,7 @@
       "median": 15.0,
       "p25": 9.99,
       "p75": 20.0,
-      "tools": 200
+      "tools": 199
     }
   }
 }
